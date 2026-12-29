@@ -1,14 +1,12 @@
 {
   "seo": {
-    "titulo": "Hematología por telemedicina en todo Chile",
-    "descripcion": "Consulta hematológica a distancia: qué se puede resolver en línea, qué necesita ser presencial, y cómo se agenda desde regiones."
+    "titulo": "Hematólogo online: telemedicina en todo Chile",
+    "descripcion": "Consulta con un hematólogo por videollamada desde cualquier región de Chile. Evaluación de anemia, ferritina, plaquetas y coagulación."
   },
   "cabecera": {
     "eyebrow": "Telemedicina",
     "titulo": "Hematología a distancia, en todo Chile",
-    "bajada": "Decimos qué se resuelve por videollamada y qué no. Una consulta a distancia que debía ser presencial no le sirve a nadie.",
-    "foto": null,
-    "fotoAlt": null
+    "bajada": "Decimos qué se resuelve por videollamada y qué no. Una consulta a distancia que debía ser presencial no le sirve a nadie."
   },
   "si": {
     "titulo": "Sí se resuelve a distancia",
